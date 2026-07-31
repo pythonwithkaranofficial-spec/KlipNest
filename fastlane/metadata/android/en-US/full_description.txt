@@ -1,0 +1,29 @@
+KlipNest is a fast, lightweight, and privacy-focused WhatsApp Status Saver that lets you save photos and videos shared as WhatsApp Status directly to your device.
+
+Designed with a clean Material Design interface, KlipNest makes it easy to browse, save, organize, and share your favorite statuses without unnecessary complexity.
+
+Features
+
+• Save WhatsApp status photos and videos
+• Preview images and videos before saving
+• Built-in media viewer
+• Share saved statuses with friends
+• Delete unwanted saved files
+• Beautiful and modern Material Design UI
+• Fast performance with minimal storage usage
+• Dark Mode support
+• Offline functionality
+• No account required
+• No watermark added to saved media
+
+Privacy First
+
+KlipNest does not collect, upload, or share your personal data. All media processing happens locally on your device.
+
+Important
+
+This application is an independent utility and is not affiliated with, endorsed by, sponsored by, or associated with WhatsApp or Meta.
+
+Please respect copyright laws and obtain permission before redistributing someone else's content.
+
+Thank you for choosing KlipNest.

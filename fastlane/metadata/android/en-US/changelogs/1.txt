@@ -1,0 +1,7 @@
+• Initial release
+• Save WhatsApp status images
+• Save WhatsApp status videos
+• Material Design UI
+• Built-in media preview
+• Dark Mode support
+• Performance improvements
